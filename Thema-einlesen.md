@@ -5,5 +5,6 @@ MVVM: https://www.codeproject.com/Articles/100175/Model-View-ViewModel-MVVM-Expl
 MVVM mit JavaFx:  https://www.youtube.com/watch?v=pPaqWbP2pvI
 
 JavaFX: http://www.javafxtutorials.com/
+http://code.makery.ch/library/javafx-8-tutorial/part1/
 
 
